@@ -22,17 +22,4 @@ With three friends, I also run a beauty media site and help beauty professionals
 </picture>
 </p>
 
-## Projects
-
-- **[QuotaBar](https://github.com/hibik1725/ai-usage-monitor)** shows Codex, Claude Code and Grok rate limits in the macOS menu bar. Swift.
-- **[task-os](https://github.com/hibik1725/task-os)** keeps AI coding sessions as local files and mirrors their status to Linear. TypeScript.
-- **[translate-proxy](https://github.com/hibik1725/translate-proxy)** serves a Japanese website in other languages from the edge. Hono on Cloudflare Workers.
-- **[speaking_AI_operator](https://github.com/hibik1725/speaking_AI_operator)** turns a spoken conversation into project requirements. Next.js and the OpenAI Realtime API.
-
-## Writing
-
-[Will you still be needed in five years?](https://zenn.dev/coconala/articles/c33e04818367b5) (Japanese)
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/hibiki-tatsuno-5a84a4362/) · [X](https://x.com/36DdkP7ioj62995)
+[LinkedIn](https://www.linkedin.com/in/hibiki-tatsuno-5a84a4362/)
